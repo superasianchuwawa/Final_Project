@@ -2,6 +2,7 @@ add_executable(memquest
     main.c
     benchmark.c
     measurement.c
+    power_monitor.c
     coremark_runner.c
     tft.c
     joystick.c
